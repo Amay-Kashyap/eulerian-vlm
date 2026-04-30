@@ -5,6 +5,7 @@ node_modules/
 dist/
 .env
 eulerian-ui/.env.local
+.claude/settings.local.json
 kaggle.json
 validation_cache/
 validation_runs/
