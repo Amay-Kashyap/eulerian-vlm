@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+node_modules/
+dist/
+.env
+eulerian-ui/.env.local
+kaggle.json
+validation_cache/
+validation_runs/
+validation_probe/
+shareable-package/

@@ -1,0 +1,9 @@
+opencv-python
+mediapipe
+scipy
+numpy
+fastapi
+uvicorn
+python-multipart
+openai
+python-dotenv

@@ -1,0 +1,94 @@
+@import url("https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700&family=Space+Grotesk:wght@400;500;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color: #18212d;
+  background:
+    radial-gradient(circle at top left, rgba(217, 91, 67, 0.18), transparent 28%),
+    radial-gradient(circle at top right, rgba(62, 124, 115, 0.18), transparent 32%),
+    linear-gradient(180deg, #f7f2ea 0%, #eef2ec 100%);
+}
+
+html {
+  min-height: 100%;
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Space Grotesk", "Segoe UI", sans-serif;
+  color: #18212d;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+@layer components {
+  .glass-panel {
+    @apply rounded-[32px] border border-white/70 bg-white/70 p-5 shadow-soft backdrop-blur sm:p-6;
+  }
+
+  .status-card {
+    @apply flex h-full flex-col justify-between rounded-[28px] border border-slate-200/80 bg-[linear-gradient(135deg,rgba(62,124,115,0.08),rgba(217,91,67,0.08))] p-5 shadow-soft;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase tracking-[0.24em] text-slate-500;
+  }
+
+  .control-button {
+    @apply rounded-[22px] bg-ink px-6 py-4 text-lg font-semibold text-white transition hover:-translate-y-0.5 hover:bg-slate-800 disabled:cursor-not-allowed disabled:bg-slate-400;
+  }
+
+  .panel-frame {
+    @apply overflow-hidden rounded-[28px] border border-slate-200/80 bg-white/85 shadow-soft;
+  }
+
+  .panel-header {
+    @apply flex items-center justify-between border-b border-slate-200/70 px-4 py-3 text-xs font-semibold uppercase tracking-[0.18em] text-slate-500;
+  }
+
+  .video-surface {
+    @apply aspect-video w-full bg-slate-100 object-cover;
+  }
+
+  .placeholder-surface {
+    @apply relative flex aspect-video items-center justify-center overflow-hidden bg-[radial-gradient(circle_at_center,rgba(62,124,115,0.08),rgba(24,33,45,0.02))];
+  }
+
+  .placeholder-grid {
+    @apply absolute inset-0 opacity-40;
+    background-image:
+      linear-gradient(rgba(62, 124, 115, 0.15) 1px, transparent 1px),
+      linear-gradient(90deg, rgba(62, 124, 115, 0.15) 1px, transparent 1px);
+    background-size: 24px 24px;
+  }
+
+  .metric-card {
+    @apply rounded-[24px] border border-slate-200/80 bg-white/80 p-5 shadow-soft;
+  }
+
+  .metric-card-pulse {
+    @apply bg-[linear-gradient(180deg,rgba(217,91,67,0.10),rgba(255,255,255,0.85))];
+  }
+
+  .metric-card-calm {
+    @apply bg-[linear-gradient(180deg,rgba(62,124,115,0.10),rgba(255,255,255,0.85))];
+  }
+
+  .risk-meter {
+    @apply relative grid h-36 w-36 place-items-center rounded-full;
+  }
+
+  .risk-meter-core {
+    @apply grid h-24 w-24 place-items-center rounded-full bg-white shadow-soft;
+  }
+
+  .flag-chip {
+    @apply rounded-full border border-slate-200 bg-slate-50 px-4 py-2 text-xs font-semibold uppercase tracking-[0.18em] text-slate-600;
+  }
+}
